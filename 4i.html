@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product</title>
+  
+  <style>
+    body {
+       font-family: Arial;
+     }
+
+     .cart {
+        background-color: yellow;
+     }
+     
+     .buy {
+        background-color: orange;
+     }
+
+     button {
+         padding: 8px 12px;
+         margin-right:10px;
+     }
+
+   </style>
+</head>
+<body>
+   
+    <h2>Adults Plain Cotton T-shirt</h2>
+    <p>Price: $7.99</p>
+
+    <button class="cart" onclick="alert('Added')">
+    Add to cart
+    </button>
+
+    <button class="buy" onclick="buyNow()">
+    Buy now
+    </button>
+   
+    <script>
+        function buyNow() {
+           console.log('Loading...');
+           alert('Purchased');
+         }
+     </script>
+</body>
+</html>
+
+    
